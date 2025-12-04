@@ -1,0 +1,39 @@
+﻿<Window x:Class="ExcursionsApp.ExcursionEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ExcursionsApp"
+        mc:Ignorable="d"
+       Title="Экскурсия" Height="500" Width="500">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Название" FontWeight="SemiBold"/>
+        <TextBox Grid.Row="1" x:Name="TxtTitle" Height="30" Margin="0,5,0,15"/>
+
+        <TextBlock Grid.Row="2" Text="Описание" FontWeight="SemiBold"/>
+        <TextBox Grid.Row="3" x:Name="TxtDesc" Height="80" TextWrapping="Wrap" AcceptsReturn="True" Margin="0,5,0,15"/>
+
+        <TextBlock Grid.Row="4" Text="Цена" FontWeight="SemiBold"/>
+        <TextBox Grid.Row="5" x:Name="TxtPrice" Height="30" Margin="0,5,0,15"/>
+
+        <TextBlock Grid.Row="6" Text="Часы" FontWeight="SemiBold"/>
+        <TextBox Grid.Row="7" x:Name="TxtHours" Height="30" Margin="0,5,0,15"/>
+
+        <StackPanel Grid.Row="8" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Сохранить" Click="Save_Click" Width="120" Margin="0,0,20,0"/>
+            <Button Content="Отмена" Click="Cancel_Click" Width="120" Background="#FFF44336"/>
+        </StackPanel>
+    </Grid>
+</Window>
